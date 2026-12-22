@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="謝泓楨的個人介紹頁面">
+  <title>謝泓楨｜個人介紹</title>
+  <style>
+    :root { --ink: #343047; --paper: #fffdfd; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 48px 20px;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(135deg, #ffe0e8, #fff0ce 25%, #e2f8e8 50%, #e1edff 75%, #f0e3ff);
+      display: grid; place-items: center;
+    }
+    main {
+      width: min(680px, 100%); background: var(--paper);
+      border-radius: 28px; padding: clamp(28px, 6vw, 52px);
+      box-shadow: 0 18px 55px rgba(76, 59, 100, .13);
+      text-align: center; position: relative; overflow: hidden;
+    }
+    .rainbow {
+      height: 9px; border-radius: 99px; margin: -18px 0 34px;
+      background: linear-gradient(90deg, #ff6b6b, #ffa94d, #ffe066, #69db7c, #4dabf7, #9775fa, #f06595);
+    }
+    .eyebrow { letter-spacing: .22em; color: #91869f; font-size: .82rem; }
+    h1 { font-size: clamp(2.2rem, 8vw, 3.5rem); margin: 12px 0 8px; }
+    .subtitle { color: #81788e; margin: 0 0 34px; }
+    .sections { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: left; }
+    section { padding: 22px; border-radius: 18px; background: #faf7ff; }
+    section:nth-child(2) { background: #f4fbf7; }
+    h2 { font-size: 1.15rem; margin: 0 0 14px; }
+    ul { margin: 0; padding-left: 1.25rem; line-height: 2; color: #625b70; }
+    .note { margin: 28px 0 0; color: #9a91a4; font-size: .9rem; }
+    @media (max-width: 520px) { .sections { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="rainbow" aria-hidden="true"></div>
+    <p class="eyebrow">HELLO, NICE TO MEET YOU</p>
+    <h1>謝泓楨</h1>
+    <p class="subtitle">歡迎來到我的個人小天地 ✨</p>
+    <div class="sections">
+      <section>
+        <h2>🌈 我的興趣</h2>
+        <ul>
+          <li>打手遊</li>
+          <li>聽歌</li>
+          <li>打羽球</li>
+        </ul>
+      </section>
+      <section>
+        <h2>⭐ 我的專長</h2>
+        <ul>
+          <li>拉花</li>
+          <li>聽歌</li>
+          <li>寫字</li>
+        </ul>
+      </section>
+    </div>
+    <p class="note">保持熱愛，繼續發現生活中的小美好。</p>
+  </main>
+</body>
+</html>
