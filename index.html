@@ -22,8 +22,15 @@
       text-align: center; position: relative; overflow: hidden;
     }
     .rainbow {
-      height: 9px; border-radius: 99px; margin: -18px 0 34px;
+      height: 9px; border-radius: 99px; margin: -18px 0 30px;
       background: linear-gradient(90deg, #ff6b6b, #ffa94d, #ffe066, #69db7c, #4dabf7, #9775fa, #f06595);
+    }
+    .profile-photo {
+      display: block; width: 148px; height: 148px; margin: 0 auto 20px;
+      object-fit: cover; object-position: center; border-radius: 50%;
+      border: 6px solid white;
+      box-shadow: 0 0 0 4px #ff9bb7, 0 0 0 8px #ffd36e, 0 0 0 12px #8bd8a8,
+                  0 10px 24px rgba(76, 59, 100, .16);
     }
     .eyebrow { letter-spacing: .22em; color: #91869f; font-size: .82rem; }
     h1 { font-size: clamp(2.2rem, 8vw, 3.5rem); margin: 12px 0 8px; }
@@ -34,12 +41,18 @@
     h2 { font-size: 1.15rem; margin: 0 0 14px; }
     ul { margin: 0; padding-left: 1.25rem; line-height: 2; color: #625b70; }
     .note { margin: 28px 0 0; color: #9a91a4; font-size: .9rem; }
-    @media (max-width: 520px) { .sections { grid-template-columns: 1fr; } }
+    @media (max-width: 520px) {
+      .sections { grid-template-columns: 1fr; }
+      .profile-photo { width: 132px; height: 132px; }
+    }
   </style>
 </head>
 <body>
   <main>
     <div class="rainbow" aria-hidden="true"></div>
+    <img class="profile-photo"
+         src="https://raw.githubusercontent.com/s30323-oss/-/main/profile%20(2).jpg"
+         alt="謝泓楨的個人頭像">
     <p class="eyebrow">HELLO, NICE TO MEET YOU</p>
     <h1>謝泓楨</h1>
     <p class="subtitle">歡迎來到我的個人小天地 ✨</p>
